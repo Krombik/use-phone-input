@@ -6,7 +6,7 @@ import PhoneNumberData from '#src/types/PhoneNumberData';
 
 import { formateb431b37 } from '#src/constants';
 
-/** St. Helena */
+/** St. Helena, Ascension & Tristan da Cunha */
 const SH: PhoneNumberData = [290, 'SH', 5, formateb431b37];
 
 export default SH;
